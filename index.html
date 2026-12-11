@@ -14,7 +14,7 @@ ul.subdetails { list-style: square; padding-left: 2em; margin: 0; }
 </head><body>
 
 <p style="font-size: 0.9em; color: #666; user-select: none;">
-  Last updated: 2026-12-09 23:45 UTC |
+  Last updated: 2026-12-11 02:08 UTC |
 <a href="https://github.com/92kns/perftest_triage_report/issues" target="_blank" style="font-size: 0.9em;">
   🐞 File an issue on GitHub
 </a>
@@ -27,30 +27,30 @@ ul.subdetails { list-style: square; padding-left: 2em; margin: 0; }
   
   <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2100529" target="_blank">Bug 2100529 - Intermittent results.MissingResultsError: Browsertime skipped 25/25 cycles missing a measurement; at most 1 may be skipped, and not all of them</a>
     <ul class="details">
-      <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-02&amp;endday=2026-12-09&amp;tree=all&amp;bug=2100529" target="_blank">Orange Factor Graph 📈</a></li>
-      <li><b>7d window:</b> <b>111</b> failures (1.0% rate) ↑ &#43;96</li>
+      <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-04&amp;endday=2026-12-11&amp;tree=all&amp;bug=2100529" target="_blank">Orange Factor Graph 📈</a></li>
+      <li><b>7d window:</b> <b>96</b> failures (1.0% rate) ↑ &#43;48</li>
       
         <li>Platforms (7d):
-          <ul class="subdetails"><li>linux2404: 38</li><li>macosx1500: 38</li><li>windows11: 35</li></ul>
+          <ul class="subdetails"><li>linux2404: 31</li><li>macosx1500: 34</li><li>windows11: 31</li></ul>
         </li>
       
       
         <li>Repository Breakdown (7d):
-          <ul class="subdetails"><li>mozilla-central: 111</li></ul>
+          <ul class="subdetails"><li>mozilla-central: 96</li></ul>
         </li>
       
-      <li><b>2d window:</b> <b>42</b> failures (0.8% rate)</li>
+      <li><b>2d window:</b> <b>30</b> failures (0.8% rate)</li>
       
         <li>Platforms (2d):
-          <ul class="subdetails"><li>linux2404: 14</li><li>macosx1500: 14</li><li>windows11: 14</li></ul>
+          <ul class="subdetails"><li>linux2404: 10</li><li>macosx1500: 10</li><li>windows11: 10</li></ul>
         </li>
       
       
         <li>Repository Breakdown (2d):
-          <ul class="subdetails"><li>mozilla-central: 42</li></ul>
+          <ul class="subdetails"><li>mozilla-central: 30</li></ul>
         </li>
       
-      <li>Opened: 7 days ago</li>
+      <li>Opened: 8 days ago</li>
       <li><b>Assigned To</b>: aglavic@mozilla.com</li>
       
     </ul>
@@ -65,75 +65,36 @@ ul.subdetails { list-style: square; padding-left: 2em; margin: 0; }
     <h2>🟥 Perma Failures</h2>
     
     <div class="component-group">
-      <h3>mozperftest</h3>
-      <ul class="buglist">
-        
-        <li>
-          <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2096592" target="_blank">Bug 2096592 - Perma android Could not install python package: failed all attempts. | cause: Because only conditioned-profile{sys_platform != &#39;darwin&#39;}==0.3 is available and the current Python version (3.9.21) does not satisfy Python&gt;=3.10</a>
-          <ul class="details">
-            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-02&amp;endday=2026-12-09&amp;tree=all&amp;bug=2096592" target="_blank">Orange Factor Graph 📈</a></li>
-            <li><b>7d window:</b> <b>1057</b> failures</li>
-            
-              <li>Platforms (7d):
-                <ul class="subdetails"><li>android-hw-a55: 539</li><li>android-hw-p6: 435</li><li>android-hw-s24: 76</li><li>windows11: 7</li></ul>
-              </li>
-            
-            
-              <li>Repository Breakdown (7d):
-                <ul class="subdetails"><li>autoland: 252</li><li>mozilla-beta: 288</li><li>mozilla-central: 508</li><li>mozilla-release: 9</li></ul>
-              </li>
-            
-            <li><b>2d window:</b> <b>462</b> failures</li>
-            
-              <li>Platforms (2d):
-                <ul class="subdetails"><li>android-hw-a55: 251</li><li>android-hw-p6: 179</li><li>android-hw-s24: 28</li><li>windows11: 4</li></ul>
-              </li>
-            
-            
-              <li>Repository Breakdown (2d):
-                <ul class="subdetails"><li>autoland: 126</li><li>mozilla-beta: 132</li><li>mozilla-central: 204</li></ul>
-              </li>
-            
-            <li>Opened: 16 days ago</li>
-            <li><b>Assigned To</b>: aglavic@mozilla.com</li>
-            
-          </ul>
-        </li>
-        
-      </ul>
-    </div>
-    
-    <div class="component-group">
       <h3>Performance</h3>
       <ul class="buglist">
         
         <li>
           <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2088310" target="_blank">Bug 2088310 - Perma custom car [taskcluster:error] Uploading error artifact public/build from file public/build with message &#34;Could not read directory &#39;/opt/worker/tasks/task</a>
           <ul class="details">
-            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-02&amp;endday=2026-12-09&amp;tree=all&amp;bug=2088310" target="_blank">Orange Factor Graph 📈</a></li>
-            <li><b>7d window:</b> <b>17</b> failures</li>
+            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-04&amp;endday=2026-12-11&amp;tree=all&amp;bug=2088310" target="_blank">Orange Factor Graph 📈</a></li>
+            <li><b>7d window:</b> <b>16</b> failures</li>
             
               <li>Platforms (7d):
-                <ul class="subdetails"><li>windows11: 8</li><li>windows: 9</li></ul>
+                <ul class="subdetails"><li>android-hw-a55: 2</li><li>windows11: 7</li><li>windows: 7</li></ul>
               </li>
             
             
               <li>Repository Breakdown (7d):
-                <ul class="subdetails"><li>mozilla-beta: 2</li><li>mozilla-central: 13</li><li>mozilla-esr153: 1</li><li>try: 1</li></ul>
+                <ul class="subdetails"><li>autoland: 2</li><li>mozilla-beta: 1</li><li>mozilla-central: 11</li><li>mozilla-esr153: 1</li><li>try: 1</li></ul>
               </li>
             
             <li><b>2d window:</b> <b>4</b> failures</li>
             
               <li>Platforms (2d):
-                <ul class="subdetails"><li>windows11: 4</li></ul>
+                <ul class="subdetails"><li>android-hw-a55: 2</li><li>windows11: 2</li></ul>
               </li>
             
             
               <li>Repository Breakdown (2d):
-                <ul class="subdetails"><li>mozilla-central: 3</li><li>mozilla-esr153: 1</li></ul>
+                <ul class="subdetails"><li>autoland: 2</li><li>mozilla-beta: 1</li><li>try: 1</li></ul>
               </li>
             
-            <li>Opened: 36 days ago</li>
+            <li>Opened: 37 days ago</li>
             
             
           </ul>
@@ -142,30 +103,30 @@ ul.subdetails { list-style: square; padding-left: 2em; margin: 0; }
         <li>
           <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2101195" target="_blank">Bug 2101195 - Perma navigation-start [tier 2] IndexError: list index out of range</a>
           <ul class="details">
-            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-02&amp;endday=2026-12-09&amp;tree=all&amp;bug=2101195" target="_blank">Orange Factor Graph 📈</a></li>
-            <li><b>7d window:</b> <b>85</b> failures</li>
+            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-04&amp;endday=2026-12-11&amp;tree=all&amp;bug=2101195" target="_blank">Orange Factor Graph 📈</a></li>
+            <li><b>7d window:</b> <b>97</b> failures</li>
             
               <li>Platforms (7d):
-                <ul class="subdetails"><li>android-hw-a55: 85</li></ul>
+                <ul class="subdetails"><li>android-hw-a55: 97</li></ul>
               </li>
             
             
               <li>Repository Breakdown (7d):
-                <ul class="subdetails"><li>autoland: 61</li><li>mozilla-central: 24</li></ul>
+                <ul class="subdetails"><li>autoland: 68</li><li>mozilla-central: 29</li></ul>
               </li>
             
-            <li><b>2d window:</b> <b>49</b> failures</li>
+            <li><b>2d window:</b> <b>32</b> failures</li>
             
               <li>Platforms (2d):
-                <ul class="subdetails"><li>android-hw-a55: 49</li></ul>
+                <ul class="subdetails"><li>android-hw-a55: 32</li></ul>
               </li>
             
             
               <li>Repository Breakdown (2d):
-                <ul class="subdetails"><li>autoland: 35</li><li>mozilla-central: 14</li></ul>
+                <ul class="subdetails"><li>autoland: 22</li><li>mozilla-central: 10</li></ul>
               </li>
             
-            <li>Opened: 6 days ago</li>
+            <li>Opened: 7 days ago</li>
             <li><b>Assigned To</b>: aglavic@mozilla.com</li>
             <li><b>NEEDINFO</b>: aglavic@mozilla.com</li>
           </ul>
